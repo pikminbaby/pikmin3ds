@@ -15,7 +15,7 @@
 
 ---
 
-## 📲 Install (one scan)
+## 📲 Install 
 
 1. On your 3DS, open **FBI**.
 2. Go to **Remote Install → Scan QR Code**.
@@ -47,16 +47,6 @@ You only set up the `pikmin` folder once. Updates don't touch it, and your saves
 
 > **No game files are included or provided, and none will be shared.** Please don't ask, and don't post links to them here.
 
-## ✨ Features
-
-- Runs on the 3DS GPU, at full speed on New 3DS hardware
-- Live radar map on the bottom screen: your Onions, the ship and ship parts
-- Saves to your SD card
-- HOME Menu icon, banner and jingle
-
-<p align="center">
-  <img src="images/splash_bottom.png" width="420" alt="Bottom screen field guide">
-</p>
 
 ## 🐞 Reporting bugs
 
