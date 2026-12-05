@@ -60,5 +60,6 @@ You only set up the `pikmin` folder once. Updates don't touch it, and your saves
 
 - Built on the community **Pikmin decompilation** and the **Open Nectar** PC port.
 - 3DS port published by **@ungernsternberglover**.
+- Dm me pikmin_baby1 on discord for any inquiries 
 
 Pikmin is a trademark of Nintendo. This is an unofficial fan project, not affiliated with or endorsed by Nintendo.
