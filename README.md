@@ -27,9 +27,9 @@
 
 Pikmin 3DS appears on your HOME Menu. **To update, scan the same code again**: it always gives you the newest version.
 
-No camera? Download `pikmin3ds.cia` from [Releases](https://github.com/pikminbaby/pikmin3ds/releases/latest), copy it to your SD card and install it with FBI.
+Download `pikmin3ds.cia` from [Releases](https://github.com/pikminbaby/pikmin3ds/releases/latest), copy it to your SD card and install it with FBI.
 
-## ✅ What you need
+
 
 | | |
 |---|---|
@@ -48,15 +48,15 @@ You only set up the `pikmin` folder once. Updates don't touch it, and your saves
 > **No game files are included or provided, and none will be shared.** Please don't ask, and don't post links to them here.
 
 
-## 🐞 Reporting bugs
+## bugs
 
 1. When something looks wrong, press **SELECT** on that screen. It saves a screenshot to the log.
 2. Take these two files from the `pikmin` folder on your SD card:
    - `pikmin_log.txt`
    - `watchdog.txt`
-3. [Open an issue](https://github.com/pikminbaby/pikmin3ds/issues/new/choose) and attach them, with a sentence about what happened.
+3. [Open an issue](https://github.com/pikminbaby/pikmin3ds/issues/new/choose)
 
-## 🙏 Credits
+
 
 - Built on the community **Pikmin decompilation** and the **Open Nectar** PC port.
 - 3DS port published by **@ungernsternberglover**.
