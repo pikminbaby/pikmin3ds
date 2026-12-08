@@ -35,7 +35,7 @@ Download `pikmin3ds.cia` from [Releases](https://github.com/pikminbaby/pikmin3ds
 |---|---|
 | **Console** | New 3DS, New 3DS XL or New 2DS XL (the original 3DS / 2DS doesn't have the power) |
 | **Software** | Custom firmware (Luma3DS) and FBI |
-| **Game** | **Your own** Pikmin GameCube disc dump, in a folder called `pikmin` in the root of your SD card |
+| **Game** | **Your own** Pikmin GameCube disc dump (must be European version), in a folder called `pikmin` in the root of your SD card |
 
 ```
 SD card
