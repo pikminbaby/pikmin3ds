@@ -29,6 +29,24 @@ Pikmin 3DS appears on your HOME Menu. **To update, scan the same code again**: i
 
 Download `pikmin3ds.cia` from [Releases](https://github.com/pikminbaby/pikmin3ds/releases/latest), copy it to your SD card and install it with FBI.
 
+---
+
+## 📲 Downloader ver 2
+
+The newer build: smoother, with bug fixes and better fps. It has its own title ID, so it installs as a **separate app** next to the original instead of replacing it.
+
+1. On your 3DS, open **FBI**.
+2. Go to **Remote Install → Scan QR Code**.
+3. Scan this code and press **Yes**.
+
+<p align="center">
+  <img src="qr_ver2.png" width="280" alt="QR code for Downloader ver 2">
+</p>
+
+**To update, scan the same code again**: it always gives you the newest ver 2 build. Your `pikmin` folder and saves are not touched.
+
+Or download `pikmin3ds.cia` from the [ver 2 release](https://github.com/pikminbaby/pikmin3ds/releases/tag/ver2), copy it to your SD card and install it with FBI.
+
 
 
 | | |
