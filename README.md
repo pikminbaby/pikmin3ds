@@ -48,6 +48,11 @@ You only set up the `pikmin` folder once. Updates don't touch it, and your saves
 > **No game files are included or provided, and none will be shared.** Please don't ask, and don't post links to them here.
 
 
+## 🛠 Source code
+
+The full source of the 3DS port is in this repository. See **[BUILDING.md](BUILDING.md)** to build it yourself.
+It contains no game files: you still need your own Pikmin disc dump to play.
+
 ## bugs
 
 1. When something looks wrong, press **SELECT** on that screen. It saves a screenshot to the log.

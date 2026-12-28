@@ -1,0 +1,12 @@
+# build output
+build/
+*.o
+*.d
+*.elf
+*.3dsx
+*.cia
+*.smdh
+*.bnr
+*.icn
+flags.stamp
+__pycache__/
