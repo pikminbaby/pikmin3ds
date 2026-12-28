@@ -22,12 +22,12 @@
 3. Scan this code and press **Yes**.
 
 <p align="center">
-  <img src="qr_ver2.png" width="280" alt="QR code for Downloader ver 2">
+  <img src="qr.png" width="280" alt="QR code for the latest Pikmin 3DS release">
 </p>
 
 **To update, scan the same code again**: it always gives you the newest build. Your `pikmin` folder and saves are not touched.
 
-Or download `pikmin3ds.cia` from the [latest release](https://github.com/pikminbaby/pikmin3ds/releases/tag/ver2), copy it to your SD card and install it with FBI.
+Or download `pikmin3ds.cia` from the [latest release](https://github.com/pikminbaby/pikmin3ds/releases/latest), copy it to your SD card and install it with FBI.
 
 
 
